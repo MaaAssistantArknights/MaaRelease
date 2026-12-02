@@ -1,37 +1,19 @@
 {
   "Official": {
     "sideStoryStage": {
-      "SSReopen": {
-        "MinimumRequired": "v6.14.0",
-        "Activity": {
-          "Tip": "SideStory「雪山降临1101」复刻",
-          "StageName": "雪山降临1101",
-          "UtcStartTime": "2026/11/22 04:00:00",
-          "UtcExpireTime": "2026/12/02 03:59:59",
-          "TimeZone": 8
-        },
-        "Stages": [
-          { "Display": "SSReopen-OS", "Value": "SSReopen-OS", "Drop": "代理1~9关" },
-          { "Display": "OS-9", "Value": "OS-9", "Drop": "31053" },
-          { "Display": "OS-8", "Value": "OS-8", "Drop": "30103" },
-          { "Display": "OS-7", "Value": "OS-7", "Drop": "30023" },
-          { "Display": "OS-4", "Value": "OS-4", "Drop": "搓玉效率0.69" }
-        ]
-      },
-      "TL": {
+      "DS": {
         "MinimumRequired": "v6.21.1",
         "Activity": {
-          "Tip": "SideStory「时间啊，向前！」",
-          "StageName": "时间啊，向前！",
-          "UtcStartTime": "2026/11/01 12:00:00",
-          "UtcExpireTime": "2026/11/22 03:59:59",
+          "Tip": "SideStory ｢星星不愿入睡｣",
+          "StageName": "星星不愿入睡",
+          "UtcStartTime": "2026/12/02 12:00:00",
+          "UtcExpireTime": "2026/12/16 03:59:59",
           "TimeZone": 8
         },
         "Stages": [
-          { "Display": "TL-9", "Value": "TL-9", "Drop": "31113" },
-          { "Display": "TL-8", "Value": "TL-8", "Drop": "31083" },
-          { "Display": "TL-7", "Value": "TL-7", "Drop": "31043" },
-          { "Display": "TL-4", "Value": "TL-4", "Drop": "搓玉效率0.69" }
+          { "Display": "DS-8", "Value": "DS-8", "Drop": "31093" },
+          { "Display": "DS-7", "Value": "DS-7", "Drop": "31013" },
+          { "Display": "DS-6", "Value": "DS-6", "Drop": "30053" }
         ]
       }
     },
@@ -43,17 +25,6 @@
       "IsResourceCollection": true
     },
     "miniGame": [
-      {
-        "MinimumRequired": "v6.23.2",
-        "Activity": "雪山降临1101",
-        "Display": "OS-喀兰贸易技术研发部",
-        "DisplayKey": "Toolbox.MiniGame.OS",
-        "Value": "MiniGame@OS@Begin",
-        "TipKey": "Toolbox.MiniGame.OS.Tip",
-        "UtcStartTime": "2026/11/22 04:00:00",
-        "UtcExpireTime": "2026/12/02 03:59:59",
-        "TimeZone": 8
-      },
       {
         "MinimumRequired": "v6.14.0",
         "Display": "黑流树海刷钱",
