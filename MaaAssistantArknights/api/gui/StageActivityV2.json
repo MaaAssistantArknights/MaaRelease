@@ -210,36 +210,19 @@
   },
   "txwy": {
     "sideStoryStage": {
-      "SSReopen": {
-        "MinimumRequired": "v6.0.1",
+      "TD": {
+        "MinimumRequired": "v6.23.4",
         "Activity": {
-          "Tip": "SideStory「眾生行記」復刻",
-          "StageName": "眾生行記 復刻",
-          "UtcStartTime": "2026/11/23 16:00:00",
-          "UtcExpireTime": "2026/12/03 03:59:59",
+          "Tip": "SideStory ｢泡影蒼霆｣",
+          "StageName": "泡影蒼霆",
+          "UtcStartTime": "2026/12/15 16:00:00",
+          "UtcExpireTime": "2026/12/29 03:59:59",
           "TimeZone": 8
         },
         "Stages": [
-          { "Display": "SSReopen-MT", "Value": "SSReopen-MT", "Drop": "代理 1~10" },
-          { "Display": "MT-10", "Value": "MT-10", "Drop": "31053" },
-          { "Display": "MT-9", "Value": "MT-9", "Drop": "30093" },
-          { "Display": "MT-8", "Value": "MT-8", "Drop": "30053" },
-          { "Display": "MT-6", "Value": "MT-6", "Drop": "搓玉效率0.69" }
-        ]
-      },
-      "PA": {
-        "MinimumRequired": "v6.0.1",
-        "Activity": {
-          "Tip": "SideStory「人們，我們」",
-          "StageName": "人們，我們",
-          "UtcStartTime": "2026/10/08 16:00:00",
-          "UtcExpireTime": "2026/10/22 03:59:59",
-          "TimeZone": 8
-        },
-        "Stages": [
-          { "Display": "PA-8", "Value": "PA-8", "Drop": "31033" },
-          { "Display": "PA-7", "Value": "PA-7", "Drop": "30053" },
-          { "Display": "PA-6", "Value": "PA-6", "Drop": "30023" }
+          { "Display": "TD-6", "Value": "TD-6", "Drop": "♥ 本關用時最短" },
+          { "Display": "TD-7", "Value": "TD-7", "Drop": "三個關卡掉率差不多" },
+          { "Display": "TD-8", "Value": "TD-8", "Drop": "推薦刷最快的" }
         ]
       }
     },
@@ -252,23 +235,13 @@
     },
     "miniGame": [
       {
-        "MinimumRequired": "v6.21.0-beta.2",
-        "DisplayKey": "Toolbox.MiniGame.SPA",
-        "Display": "衛戍協議：盟約",
-        "Value": "MiniGame@SPA@Begin",
-        "TipKey": "Toolbox.MiniGame.SPA.Tip",
-        "UtcStartTime": "2026/09/24 16:00:00",
-        "UtcExpireTime": "2026/11/05 03:59:59",
-        "TimeZone": 8
-      },
-      {
-        "MinimumRequired": "v6.21.0-beta.2",
-        "DisplayKey": "Toolbox.MiniGame.All.IvyVine",
-        "Display": "爭鋒頻道：綠藤城",
-        "Value": "MiniGame@ALL@GreenGrass@IvyVine@Begin",
-        "TipKey": "Toolbox.MiniGame.All.IvyVine.Tip",
-        "UtcStartTime": "2026/10/26 16:00:00",
-        "UtcExpireTime": "2026/11/09 03:59:59",
+        "MinimumRequired": "v6.23.4",
+        "DisplayKey": "Toolbox.MiniGame.PF",
+        "Display": "陣地足球錦標賽",
+        "Value": "MiniGame@PF@Begin",
+        "TipKey": "Toolbox.MiniGame.PF.Tip",
+        "UtcStartTime": "2026/12/08 16:00:00",
+        "UtcExpireTime": "2026/12/22 03:59:59",
         "TimeZone": 8
       }
     ]
