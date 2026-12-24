@@ -55,33 +55,21 @@
   },
   "YoStarJP": {
     "sideStoryStage": {
-      "CF": {
-        "MinimumRequired": "v6.0.1",
+      "AD": {
+        "MinimumRequired": "v6.23.0",
         "Activity": {
-          "Tip": "サイドストーリー「紅炎遣らう落葉」復刻",
-          "StageName": "CF",
-          "UtcStartTime": "2026/11/30 16:00:00",
-          "UtcExpireTime": "2026/12/10 03:59:59",
+          "Tip": "サイドストーリー「緋染めのビロード」復刻",
+          "StageName": "AD",
+          "UtcStartTime": "2026/12/26 04:00:00",
+          "UtcExpireTime": "2027/01/05 03:59:59",
           "TimeZone": 9
         },
         "Stages": [
-          { "Display": "SSReopen-CF", "Value": "SSReopen-CF", "Drop": "復刻代理指揮 1~8", "MinimumRequired": "v6.10.5" },
-          { "Display": "CF-8", "Value": "CF-8", "Drop": "このステージ効率最高" }
-        ]
-      },
-      "TD": {
-        "MinimumRequired": "v6.22.1-beta.1",
-        "Activity": {
-          "Tip": "コラボイベント「泡影を穿つ碧雷」",
-          "StageName": "泡影を穿つ碧雷",
-          "UtcStartTime": "2026/11/16 16:00:00",
-          "UtcExpireTime": "2026/11/30 03:59:59",
-          "TimeZone": 9
-        },
-        "Stages": [
-          { "Display": "TD-6", "Value": "TD-6", "Drop": "このステージ最速クリア" },
-          { "Display": "TD-7", "Value": "TD-7", "Drop": "同じの錬金素材" },
-          { "Display": "TD-8", "Value": "TD-8", "Drop": "どれでもいい" }
+          { "Display": "SSReopen-AD", "Value": "SSReopen-AD", "Drop": "復刻代理指揮 1~8" },
+          { "Display": "AD-8", "Value": "AD-8", "Drop": "31023" },
+          { "Display": "AD-7", "Value": "AD-7", "Drop": "30033" },
+          { "Display": "AD-6", "Value": "AD-6", "Drop": "30063" },
+          { "Display": "AD-3", "Value": "AD-3", "Drop": "1理性あたり0.98合成玉" }
         ]
       }
     },
@@ -107,33 +95,21 @@
   },
   "YoStarKR": {
     "sideStoryStage": {
-      "CF": {
-        "MinimumRequired": "v6.0.1",
+      "AD": {
+        "MinimumRequired": "v6.23.0",
         "Activity": {
-          "Tip": "재개방 SideStory '불을 쫓는 낙엽'",
-          "StageName": "CF",
-          "UtcStartTime": "2026/11/30 16:00:00",
-          "UtcExpireTime": "2026/12/10 03:59:59",
+          "Tip": "재개방 SideStory '붉게 물든 벨벳'",
+          "StageName": "AD",
+          "UtcStartTime": "2026/12/26 04:00:00",
+          "UtcExpireTime": "2027/01/05 03:59:59",
           "TimeZone": 9
         },
         "Stages": [
-          { "Display": "SSReopen-CF", "Value": "SSReopen-CF", "Drop": "재개방 대리지휘 1~8", "MinimumRequired": "v6.10.5" },
-          { "Display": "CF-8", "Value": "CF-8", "Drop": "이 스테이지 효율 최고" }
-        ]
-      },
-      "TD": {
-        "MinimumRequired": "v6.22.1-beta.1",
-        "Activity": {
-          "Tip": "콜라보 이벤트 '포영을 뚫는 창뢰'",
-          "StageName": "포영을 뚫는 창뢰",
-          "UtcStartTime": "2026/11/16 16:00:00",
-          "UtcExpireTime": "2026/11/30 03:59:59",
-          "TimeZone": 9
-        },
-        "Stages": [
-          { "Display": "TD-6", "Value": "TD-6", "Drop": "연금 소재, 빠른 곳 우선" },
-          { "Display": "TD-7", "Value": "TD-7", "Drop": "연금 소재, 빠른 곳 우선" },
-          { "Display": "TD-8", "Value": "TD-8", "Drop": "연금 소재, 빠른 곳 우선" }
+          { "Display": "SSReopen-AD", "Value": "SSReopen-AD", "Drop": "재개방 대리지휘 1~8" },
+          { "Display": "AD-8", "Value": "AD-8", "Drop": "31023" },
+          { "Display": "AD-7", "Value": "AD-7", "Drop": "30033" },
+          { "Display": "AD-6", "Value": "AD-6", "Drop": "30063" },
+          { "Display": "AD-3", "Value": "AD-3", "Drop": "이성 당 0.98 합성옥" }
         ]
       }
     },
@@ -159,33 +135,21 @@
   },
   "YoStarEN": {
     "sideStoryStage": {
-      "CF": {
-        "MinimumRequired": "v6.0.1",
+      "AD": {
+        "MinimumRequired": "v6.23.0",
         "Activity": {
-          "Tip": "A Flurry to the Flame - Rerun",
-          "StageName": "CF",
-          "UtcStartTime": "2026/11/30 08:00:00",
-          "UtcExpireTime": "2026/12/10 03:59:59",
+          "Tip": "Act or Die - Rerun",
+          "StageName": "AD",
+          "UtcStartTime": "2026/12/26 04:00:00",
+          "UtcExpireTime": "2027/01/05 03:59:59",
           "TimeZone": -7
         },
         "Stages": [
-          { "Display": "SSReopen-CF", "Value": "SSReopen-CF", "Drop": "Rerun Auto Deploy 1~8", "MinimumRequired": "v6.10.5" },
-          { "Display": "CF-8", "Value": "CF-8", "Drop": "Most efficient stage" }
-        ]
-      },
-      "TD": {
-        "MinimumRequired": "v6.22.1-beta.1",
-        "Activity": {
-          "Tip": "Thunder in the Azure Dream",
-          "StageName": "Thunder in the Azure Dream",
-          "UtcStartTime": "2026/11/16 08:00:00",
-          "UtcExpireTime": "2026/11/30 03:59:59",
-          "TimeZone": -7
-        },
-        "Stages": [
-          { "Display": "TD-6", "Value": "TD-6", "Drop": "Fastest clearing time" },
-          { "Display": "TD-7", "Value": "TD-7", "Drop": "Same drop rate" },
-          { "Display": "TD-8", "Value": "TD-8", "Drop": "Any of them is fine" }
+          { "Display": "SSReopen-AD", "Value": "SSReopen-AD", "Drop": "Rerun Auto Deploy 1~8" },
+          { "Display": "AD-8", "Value": "AD-8", "Drop": "31023" },
+          { "Display": "AD-7", "Value": "AD-7", "Drop": "30033" },
+          { "Display": "AD-6", "Value": "AD-6", "Drop": "30063" },
+          { "Display": "AD-3", "Value": "AD-3", "Drop": "0.98 Orundum per Sanity" }
         ]
       }
     },
