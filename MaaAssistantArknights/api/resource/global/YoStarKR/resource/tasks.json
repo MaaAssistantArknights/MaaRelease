@@ -1,4 +1,103 @@
 {
+    "BlackFlowTemporary@StartExplore": {
+        "text": ["탐험시작"],
+        "ocrReplace": [[" ", ""]]
+    },
+    "BlackFlowTemporary@SpecialMissionVideo": {
+        "text": ["특근임무영상"],
+        "ocrReplace": [[" ", ""]]
+    },
+    "BlackFlowTemporary@ChooseSpecialSquad": {
+        "text": ["특근분대"],
+        "ocrReplace": [[" ", ""]]
+    },
+    "BlackFlowTemporary@ChooseSpecialSquad-Confirm": {
+        "text": ["하시겠습니까"]
+    },
+    "BlackFlowTemporary@ChooseStrategy": {
+        "text": ["차근차근"]
+    },
+    "BlackFlowTemporary@ChooseStrategy-Confirm": {
+        "text": ["하시겠습니까"]
+    },
+    "BlackFlowTemporary@ChooseRecruitVoucher": {
+        "text": ["디펜더"]
+    },
+    "BlackFlowTemporary@ChooseMechanic": {
+        "text": ["메커니스트"],
+        "roi": [610, 0, 120, 720]
+    },
+    "BlackFlowTemporary@ConfirmRecruit": {
+        "doc": "The voucher screen has a confirm button at the same position",
+        "text": ["확인"],
+        "next": ["BlackFlowTemporary@InitialRecruit", "#self", "BlackFlowTemporary@WaitInitialRecruit"]
+    },
+    "BlackFlowTemporary@InitialRecruit": {
+        "text": ["초기모집"],
+        "ocrReplace": [[" ", ""]]
+    },
+    "BlackFlowTemporary@ChooseCasterVoucher": {
+        "text": ["캐스터"]
+    },
+    "BlackFlowTemporary@GiveUpRecruit": {
+        "text": ["포기"]
+    },
+    "BlackFlowTemporary@ChooseSniperVoucher": {
+        "text": ["스나이퍼"]
+    },
+    "BlackFlowTemporary@GiveUpSniperRecruit": {
+        "text": ["포기"]
+    },
+    "BlackFlowTemporary@ChooseTreeSea": {
+        "text": ["수해에침몰"],
+        "ocrReplace": [[" ", ""]]
+    },
+    "BlackFlowTemporary@ActionPoint": {
+        "text": ["행동력", "행동", "동력"]
+    },
+    "BlackFlowTemporary@StructuralPrinciple": {
+        "text": ["구조적원리"],
+        "ocrReplace": [[" ", ""]]
+    },
+    "BlackFlowTemporary@BolivarSkin": {
+        "text": ["볼리바", "표층"]
+    },
+    "BlackFlowTemporary@UnknownMystery": {
+        "text": ["미지의신비"],
+        "ocrReplace": [[" ", ""]]
+    },
+    "BlackFlowTemporary@DepartFor": {
+        "text": ["바로가기"]
+    },
+    "BlackFlowTemporary@InvestSystem": {
+        "text": ["미래를위한투자"],
+        "ocrReplace": [[" ", ""]]
+    },
+    "BlackFlowTemporary@InvestEntry": {
+        "text": ["투자입구"],
+        "ocrReplace": [[" ", ""]]
+    },
+    "BlackFlowTemporary@InvestConfirmLoop": {
+        "text": ["투자한다"]
+    },
+    "BlackFlowTemporary@InvestShortMoney": {
+        "text": ["부족"],
+        "roi": [890, 460, 200, 55]
+    },
+    "BlackFlowTemporary@InvestLimited": {
+        "text": ["투자제한"],
+        "ocrReplace": [[" ", ""]]
+    },
+    "BlackFlowTemporary@InvestMax": {
+        "text": ["달성"],
+        "roi": [982, 28, 298, 289]
+    },
+    "BlackFlowTemporary@StopAt": {
+        "text": ["현재"]
+    },
+    "BlackFlowTemporary@WaitInitializing": {
+        "text": ["초기화"]
+    },
     "OrundumActivities": {
         "text": ["용문", "복권방", "소원", "게시판"]
     },
