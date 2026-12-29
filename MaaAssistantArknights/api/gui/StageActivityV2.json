@@ -184,6 +184,20 @@
   },
   "txwy": {
     "sideStoryStage": {
+      "SSReopen": {
+        "MinimumRequired": "v6.23.5",
+        "Activity": {
+          "Tip": "SideStory「落葉逐火」復刻",
+          "StageName": "落葉逐火",
+          "UtcStartTime": "2026/12/29 04:00:00",
+          "UtcExpireTime": "2027/01/12 03:59:59",
+          "TimeZone": 8
+        },
+        "Stages": [
+          { "Display": "SSReopen-CF", "Value": "SSReopen-CF", "Drop": "代理1~8關" },
+          { "Display": "CF-8", "Value": "CF-8", "Drop": "本關效率最高" }
+        ]
+      },
       "TD": {
         "MinimumRequired": "v6.23.5",
         "Activity": {
