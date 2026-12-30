@@ -1042,7 +1042,7 @@ def main() -> None:
         const GROUPINFO_API = {groupinfo_api_json};
         const groupInfoCache = Object.create(null); // gid -> info | null(failed)
 
-        // 未选平台不自动跳转；URL/?platform= 指定时等同已选并启动跳转
+        // 选中平台后才启动自动跳转
         let redirectEnabled = false;
         let countdown = 8;
         let countdownTimer = null;
@@ -1095,7 +1095,7 @@ def main() -> None:
             const text = document.getElementById("redirectText");
             if (text) {{
                 text.replaceChildren();
-                text.appendChild(document.createTextNode("已选择平台，页面将在 "));
+                text.appendChild(document.createTextNode("页面将在 "));
                 const cd = document.createElement("span");
                 cd.id = "countdown";
                 cd.textContent = String(countdown);
@@ -1437,6 +1437,23 @@ def main() -> None:
             return "";
         }}
 
+        function detectPlatform() {{
+            const platform = navigator.userAgentData && navigator.userAgentData.platform;
+            if (platform) return normalizePlatform(platform);
+
+            const device = navigator.userAgent + " " + navigator.platform;
+            // Android 的 UA 通常也包含 Linux，iOS 的 UA 可能包含 Mac OS X
+            if (/Android/i.test(device)) return "android";
+            if (/iPhone|iPad|iPod|CrOS/i.test(device)) return "";
+            if (/Windows|Win32|Win64/i.test(device)) return "windows";
+            if (/Macintosh|MacIntel|Mac OS X/i.test(device)) {{
+                // iPadOS 的桌面模式会报告为 Mac
+                return navigator.maxTouchPoints > 1 ? "" : "mac";
+            }}
+            if (/Linux/i.test(device)) return "linux";
+            return "";
+        }}
+
         function syncPlatformToUrl(platform) {{
             try {{
                 const url = new URL(window.location.href);
@@ -1502,16 +1519,15 @@ def main() -> None:
             startRedirect(rec.url);
         }}
 
-        // URL 带平台时自动选中，无需手动点
-        // 例: ?platform=windows  ?os=android  ?p=mac  ?platform=linux  #windows
-        function initPlatformFromUrl() {{
-            const p = platformFromUrl();
-            if (p) selectPlatform(p, {{ skipUrlSync: true }});
+        // 链接指定的平台优先；仅手动切换时将平台写入 URL
+        function initPlatform() {{
+            const platform = platformFromUrl() || detectPlatform();
+            if (platform) selectPlatform(platform, {{ skipUrlSync: true }});
         }}
         if (document.readyState === "loading") {{
-            document.addEventListener("DOMContentLoaded", initPlatformFromUrl);
+            document.addEventListener("DOMContentLoaded", initPlatform);
         }} else {{
-            initPlatformFromUrl();
+            initPlatform();
         }}
     </script>
 </head>
@@ -1526,7 +1542,7 @@ def main() -> None:
             <p id="join-gid" style="display:none"></p>
 
             <div class="platform-row">
-                <span class="platform-label">请先选择平台：</span>
+                <span class="platform-label">客户端平台：</span>
                 <div class="platform-tabs" role="group" aria-label="客户端平台">
 {platform_tabs_html}
                 </div>
