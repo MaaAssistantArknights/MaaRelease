@@ -337,6 +337,7 @@
         // 与 gen_index.py 同一 GROUPINFO_API（可由环境变量覆盖后注入）
         const GROUPINFO_API = "https://join.maameow.com/api/groupinfo";
         const groupInfoCache = Object.create(null); // gid -> info | null(failed)
+        const loadingPlatforms = new Set();
 
         // 选中平台后才启动自动跳转
         let redirectEnabled = false;
@@ -608,12 +609,17 @@
             if (cachedNow.length) {
                 applyPlatformInfoForIds(platform, cachedNow, recGid);
             }
-            // 逐批回调：哪批好了就先画哪批
-            await fetchGroupInfoBatch(unique, (partIds) => {
-                // 平台已切换则丢弃过期回调
-                if (currentPlatform !== platform) return;
-                applyPlatformInfoForIds(platform, partIds, recGid);
-            });
+            // 切回平台时复用仍在进行的请求
+            if (loadingPlatforms.has(platform)) return;
+            loadingPlatforms.add(platform);
+            try {
+                await fetchGroupInfoBatch(unique, (partIds) => {
+                    if (currentPlatform !== platform) return;
+                    applyPlatformInfoForIds(platform, partIds, recGid);
+                });
+            } finally {
+                loadingPlatforms.delete(platform);
+            }
         }
 
         function resetGroupRecommendMarks() {
@@ -734,13 +740,14 @@
         }
 
         function detectPlatform() {
-            const platform = navigator.userAgentData && navigator.userAgentData.platform;
-            if (platform) return normalizePlatform(platform);
+            const hint = navigator.userAgentData && navigator.userAgentData.platform;
+            const platform = normalizePlatform(hint);
+            if (platform) return platform;
 
-            const device = navigator.userAgent + " " + navigator.platform;
+            const device = [hint, navigator.userAgent, navigator.platform].join(" ");
             // Android 的 UA 通常也包含 Linux，iOS 的 UA 可能包含 Mac OS X
+            if (/\b(iPhone|iPad|iPod|iOS|CrOS|Chrome ?OS)/i.test(device)) return "";
             if (/Android/i.test(device)) return "android";
-            if (/iPhone|iPad|iPod|CrOS/i.test(device)) return "";
             if (/Windows|Win32|Win64/i.test(device)) return "windows";
             if (/Macintosh|MacIntel|Mac OS X/i.test(device)) {
                 // iPadOS 的桌面模式会报告为 Mac
